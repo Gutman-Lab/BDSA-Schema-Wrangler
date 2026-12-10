@@ -168,6 +168,70 @@
                                 "pattern": "^\\d+:\\d+$"
                             }
                         }
+                    },
+                    "Ubiq": {
+                        "type": "object",
+                        "title": "Ubiquitin",
+                        "properties": {
+                            "vendor": {
+                                "type": "string",
+                                "pattern": "^\\w+$"
+                            },
+                            "dilution": {
+                                "type": "string",
+                                "pattern": "^\\w+$"
+                            }
+                        }
+                    },
+                    "p62": {
+                        "type": "object",
+                        "title": "p62 (Sequestosome-1)",
+                        "properties": {
+                            "vendor": {
+                                "type": "string",
+                                "pattern": "^\\w+$"
+                            },
+                            "dilution": {
+                                "type": "string",
+                                "pattern": "^\\w+$"
+                            }
+                        }
+                    },
+                    "GFAP": {
+                        "type": "object",
+                        "title": "GFAP (Glial Fibrillary Acidic Protein)",
+                        "properties": {
+                            "vendor": {
+                                "type": "string",
+                                "pattern": "^\\w+$"
+                            },
+                            "dilution": {
+                                "type": "string",
+                                "pattern": "^\\w+$"
+                            }
+                        }
+                    },
+                    "LFB": {
+                        "type": "object",
+                        "title": "Luxol Fast Blue",
+                        "properties": {
+                            "counterstain": {
+                                "type": "string",
+                                "title": "Counterstain",
+                                "enum": [
+                                    "PAS",
+                                    "none"
+                                ]
+                            },
+                            "vendor": {
+                                "type": "string",
+                                "pattern": "^\\w+$"
+                            },
+                            "dilution": {
+                                "type": "string",
+                                "pattern": "^\\w+$"
+                            }
+                        }
                     }
                 },
                 "minProperties": 1,
